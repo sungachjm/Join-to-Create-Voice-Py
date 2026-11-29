@@ -1,0 +1,7 @@
+[
+  { "type": "custom", "text": "Vào Join to Create để tạo phòng" },
+  { "type": "watching", "text": "{members} thành viên" },
+  { "type": "playing", "text": "với {rooms} phòng voice" },
+  { "type": "listening", "text": "tiếng cười trong phòng voice" },
+  { "type": "custom", "text": "Dùng nút điều khiển trong phòng của bạn" }
+]
